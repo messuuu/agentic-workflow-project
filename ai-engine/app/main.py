@@ -4,7 +4,7 @@ from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 
-from app.api.routes.inference import router as inference_router
+from app.prompts.api.routes.inference import router as inference_router
 from app.config import AIEngineSettings, get_settings
 from app.errors import AIEngineError
 from app.llm.openrouter_client import OpenRouterClient
